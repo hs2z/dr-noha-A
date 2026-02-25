@@ -1,0 +1,76 @@
+2024-05-20 12:55:27.732 [CORE] WinGet, version [1.7.11261], activity [{6DF5D9B4-602C-41DA-9026-7BC87D68D049}]
+2024-05-20 12:55:27.733 [CORE] OS: Windows.Desktop v10.0.22631.3593
+2024-05-20 12:55:27.733 [CORE] Command line Args: "C:\Program Files\WindowsApps\Microsoft.DesktopAppInstaller_1.22.11261.0_x64__8wekyb3d8bbwe\WindowsPackageManagerServer.exe" -Embedding
+2024-05-20 12:55:27.733 [CORE] Package: Microsoft.DesktopAppInstaller v1.22.11261.0
+2024-05-20 12:55:27.733 [CORE] IsCOMCall:1; Caller: C:\Windows\explorer.exe
+2024-05-20 12:55:27.773 [REPO] Sending http GET request to: https://storeedgefd.dsx.mp.microsoft.com/v9.0/information
+2024-05-20 12:55:28.400 [REPO] Response status: 200
+2024-05-20 12:55:28.401 [REPO] Authentication node not found. Assuming authentication type none.
+2024-05-20 12:55:28.401 [REPO] Sending http GET request to: https://storeedgefd.dsx.mp.microsoft.com/v9.0/information
+2024-05-20 12:55:28.482 [REPO] Response status: 200
+2024-05-20 12:55:28.482 [REPO] Authentication node not found. Assuming authentication type none.
+2024-05-20 12:55:28.486 [REPO] Creating new SQLite Index with version [Latest] at ':memory:'
+2024-05-20 12:55:28.556 [REPO] Reading MSI UpgradeCodes
+2024-05-20 12:55:28.694 [REPO] Reading MSI UpgradeCodes
+2024-05-20 12:55:28.761 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(1) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.768 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(2) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.776 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(3) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.778 [FAIL] WindowsPackageManager.dll!00007FFF7110955B: LogHr(1) tid(27c8) 80070490 Element not found.
+
+2024-05-20 12:55:28.778 [FAIL] WindowsPackageManager.dll!00007FFF70F1B31B: LogHr(2) tid(27c8) 80070490 Element not found.
+
+2024-05-20 12:55:28.778 [REPO] winrt::hresult_error[0x80070490: Element not found.] exception thrown when getting DisplayName for Microsoft.WindowsAppRuntime.1.2_8wekyb3d8bbwe
+2024-05-20 12:55:28.781 [FAIL] WindowsPackageManager.dll!00007FFF7110955B: LogHr(3) tid(27c8) 80070490 Element not found.
+
+2024-05-20 12:55:28.782 [FAIL] WindowsPackageManager.dll!00007FFF70F1B31B: LogHr(4) tid(27c8) 80070490 Element not found.
+
+2024-05-20 12:55:28.782 [REPO] winrt::hresult_error[0x80070490: Element not found.] exception thrown when getting DisplayName for Microsoft.WindowsAppRuntime.1.2_8wekyb3d8bbwe
+2024-05-20 12:55:28.782 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(4) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.805 [FAIL] WindowsPackageManager.dll!00007FFF7110955B: LogHr(5) tid(27c8) 80070490 Element not found.
+
+2024-05-20 12:55:28.805 [FAIL] WindowsPackageManager.dll!00007FFF70F1B31B: LogHr(6) tid(27c8) 80070490 Element not found.
+
+2024-05-20 12:55:28.805 [REPO] winrt::hresult_error[0x80070490: Element not found.] exception thrown when getting DisplayName for Microsoft.WindowsAppRuntime.1.3_8wekyb3d8bbwe
+2024-05-20 12:55:28.807 [FAIL] WindowsPackageManager.dll!00007FFF7110955B: LogHr(7) tid(27c8) 80070490 Element not found.
+
+2024-05-20 12:55:28.808 [FAIL] WindowsPackageManager.dll!00007FFF70F1B31B: LogHr(8) tid(27c8) 80070490 Element not found.
+
+2024-05-20 12:55:28.808 [REPO] winrt::hresult_error[0x80070490: Element not found.] exception thrown when getting DisplayName for Microsoft.WindowsAppRuntime.1.3_8wekyb3d8bbwe
+2024-05-20 12:55:28.808 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(5) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.812 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(6) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.824 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(7) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.830 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(8) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.873 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(9) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.906 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(10) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.913 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(11) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.921 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(12) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.929 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(13) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.936 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(14) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:28.983 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(15) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:29.192 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(16) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:29.268 [FAIL] C:\__w\1\s\external\pkg\src\AppInstallerRepositoryCore\Microsoft\Schema\1_0\Interface_1_0.cpp(197)\WindowsPackageManager.dll!00007FFF711374CC: (caller: 00007FFF7113E129) Exception(17) tid(27c8) 800700B7 Cannot create a file when that file already exists.
+
+2024-05-20 12:55:29.323 [REPO] Finding available package from installed package using system reference search: Query:[none] Include:ProductCode='git_is1'[Exact] Include:NormalizedNameAndPublisher='git'+'thegitdevelopmentcommunity'[Exact]
+2024-05-20 12:55:29.334 [REPO] Opening database for ReadWrite at 'C:\Users\hamod\AppData\Local\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\StoreEdgeFD\installed.db'
+2024-05-20 12:55:29.335 [REPO] Opened SQLite Index with version [1.6], last write [2023-09-07 16:49:55.000]
+2024-05-20 12:55:29.339 [REPO] Sending http POST request to: https://storeedgefd.dsx.mp.microsoft.com/v9.0/manifestSearch
+2024-05-20 12:55:29.497 [REPO] Response status: 200
+2024-05-20 12:55:29.537 [REPO] Finding available package from installed package using system reference search: Query:[none] Include:ProductCode='git_is1'[Exact] Include:NormalizedNameAndPublisher='git'+'thegitdevelopmentcommunity'[Exact]
+2024-05-20 12:55:29.544 [REPO] Opening database for ReadWrite at 'C:\Users\hamod\AppData\Local\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\Microsoft.Winget.Source_8wekyb3d8bbwe\installed.db'
+2024-05-20 12:55:29.545 [REPO] Opened SQLite Index with version [1.6], last write [2023-10-13 16:50:15.000]

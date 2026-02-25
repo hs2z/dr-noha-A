@@ -1,0 +1,45 @@
+2024-05-20T09:55:43.590086+03:00 0x00002fa8 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread : TelemetryServiceWorker
+2024-05-20T09:55:43.637961+03:00 0x00002784 <INFO> TelemetryService: Sampling rules from previous session recovered
+2024-05-20T09:55:43.638955+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(1) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.638955+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(2) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.639954+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(3) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.639954+03:00 0x00002784 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2024-05-20T09:55:43.647931+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(4) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.647931+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(5) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.648930+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(6) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.648930+03:00 0x00002784 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2024-05-20T09:55:43.648930+03:00 0x00002784 <INFO> TelemetryService: Restored sampling rules from previous session
+2024-05-20T09:55:43.657904+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(7) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.657904+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(8) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.657904+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(9) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.657904+03:00 0x00002784 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2024-05-20T09:55:43.665883+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(10) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.665883+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(11) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.665883+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(12) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.665883+03:00 0x00002784 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2024-05-20T09:55:43.673862+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(13) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.673862+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(14) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.673862+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(15) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.673862+03:00 0x00002784 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2024-05-20T09:55:43.682839+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(16) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.682839+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(17) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.682839+03:00 0x00002784 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF789554285: (caller: 00007FF7894C34A6) LogHr(18) tid(2784) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.682839+03:00 0x00002784 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2024-05-20T09:55:43.687825+03:00 0x00002784 <INFO> BackgroundTaskBase: Registering msteamsupdate.exe as bgtask com server for task: TeamsTfwEcsTask
+2024-05-20T09:55:43.706774+03:00 0x000014d8 <INFO> EcsBackgroundTask: Starting ecs background task
+2024-05-20T09:55:43.707793+03:00 0x000014d8 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF7895D52BD: (caller: 00007FF789508975) LogHr(19) tid(14d8) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.707793+03:00 0x000014d8 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(102)\ms-teamsupdate.exe!00007FF78950962C: (caller: 00007FF78952DB84) LogHr(20) tid(14d8) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.707793+03:00 0x000014d8 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF7895097BB: (caller: 00007FF78952DB84) LogHr(21) tid(14d8) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.707793+03:00 0x000014d8 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(102)\ms-teamsupdate.exe!00007FF7894FC7F6: (caller: 00007FF789509972) LogHr(22) tid(14d8) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.707793+03:00 0x000014d8 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF7895D52BD: (caller: 00007FF7895099A4) LogHr(23) tid(14d8) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.707793+03:00 0x000014d8 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(42)\ms-teamsupdate.exe!00007FF7895D52BD: (caller: 00007FF789509B2D) LogHr(24) tid(14d8) 80070002 The system cannot find the file specified.
+2024-05-20T09:55:43.707793+03:00 0x000014d8 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2024-05-20T09:55:43.766640+03:00 0x000014d8 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting  as default tenant
+2024-05-20T09:55:43.813493+03:00 0x000014d8 <INFO> EcsFetchCompletion: Ecs settings are already up to date
+2024-05-20T09:55:43.824460+03:00 0x000014d8 <INFO> EcsBackgroundTask: Completed ecs background task
+2024-05-20T09:55:44.930762+03:00 0x00002784 <INFO> TelemetryService: Telemetry service stopped
+2024-05-20T09:55:45.479775+03:00 0x00002784 <INFO> TelemetryService: Telemetry service stopped
+2024-05-20T09:55:45.811162+03:00 0x00002784 <INFO> TelemetryService: Telemetry service stopped
+2024-05-20T09:55:46.895807+03:00 0x00002784 <INFO> TelemetryService: Telemetry service stopped
+2024-05-20T09:55:47.980252+03:00 0x00002784 <INFO> TelemetryService: Telemetry service stopped
+2024-05-20T09:55:49.074809+03:00 0x00002784 <INFO> TelemetryService: Telemetry service stopped
